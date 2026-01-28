@@ -10,7 +10,7 @@ Este repositório contém os desafios e exercícios desenvolvidos durante o curs
 
 ## 💻 Ambiente
 * **OS:** Fedora Linux
-* **Editor:** Cursor
+* **Editor:** VS code
 * **Linguagem:** JavaScript
 
 ---
